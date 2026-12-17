@@ -1,26 +1,36 @@
 # M_Dyno
 
+<!-- M-DISTRIBUTION:BEGIN -->
+## M_STORE distribution
+
+**Status checked on 2026-12-17:** Independent repository prepared; no installable component is present in the central catalog yet. Publication requires package qualification and verification. Power and torque curves are estimates.
+
+[Current catalog](https://github.com/nunovelasco-creator/M_STORE/blob/main/catalog.json) · [Sync status](https://github.com/nunovelasco-creator/M_STORE/blob/main/status.json) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
+
+The live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.
+<!-- M-DISTRIBUTION:END -->
+
 <!-- M-DOCS:BEGIN -->
-## Estado atual / Current status
+## Current status
 
-> Secção gerada automaticamente a partir do código, releases e catálogo. Não implica validação física no MGU. As secções descritivas abaixo mantêm o histórico do projeto.
+> Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Última alteração na main:** [a90e9130](https://github.com/nunovelasco-creator/M_Dyno/commit/a90e913077b8b971cb79184c09aa8fcac80a7691) — 2026-12-17
-- **Código e histórico:** [Commits](https://github.com/nunovelasco-creator/M_Dyno/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Dyno/releases) · [Testes / Actions](https://github.com/nunovelasco-creator/M_Dyno/actions)
-- **Base upstream registada:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+- **Latest change on main:** [a90e9130](https://github.com/nunovelasco-creator/M_Dyno/commit/a90e913077b8b971cb79184c09aa8fcac80a7691) — 2026-12-17
+- **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Dyno/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Dyno/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Dyno/actions)
+- **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
-### Versões no código / Source versions
+### Source versions
 
-| Componente | Versão | Fonte |
+| Component | Version | Source |
 |---|---|---|
-| M&#95;Dyno | 1.7.1 | [Manifesto](https://github.com/nunovelasco-creator/M_Dyno/blob/main/apps/dyno/app.json) |
+| M&#95;Dyno | 1.7.1 | [Manifest](https://github.com/nunovelasco-creator/M_Dyno/blob/main/apps/dyno/app.json) |
 
-### Publicações recentes / Recent releases
+### Recent releases
 
-Ainda não há releases versionadas publicadas neste repositório.
-- [Consultar versões efetivamente disponíveis na M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status)
+No versioned releases have been published in this repository yet.
+- [See versions actually available in M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status)
 
-### Histórico recente / Recent changes
+### Recent changes
 
 - [a90e9130](https://github.com/nunovelasco-creator/M_Dyno/commit/a90e913077b8b971cb79184c09aa8fcac80a7691) · 2026-12-17 — Fix candidate manifest write indentation in qualification workflow
 - [df94991e](https://github.com/nunovelasco-creator/M_Dyno/commit/df94991ed53f44c9d05f3bdb6b30ae5ed96708cd) · 2026-12-17 — docs: mirror original application documentation
@@ -31,23 +41,23 @@ Ainda não há releases versionadas publicadas neste repositório.
 <!-- M-DOCS:END -->
 
 <!-- M-UPSTREAM-DOCS:BEGIN -->
-## M_Dyno — adaptação do projeto original
+## M_Dyno — adaptation of the original project
 
-**Origem:** [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [base aceite 24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+**Upstream:** [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [accepted baseline 24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
-**Alterações específicas da nossa aplicação:** Nome e ícone próprios; layout, lógica e funções originais preservados.
+**M-specific changes:** Custom name and icon; original layout, logic and functions preserved.
 
-**Instalação da versão M:** [M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status). Não instalar simultaneamente a versão original com o mesmo ID.
+**Installing the M edition:** [M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status). Do not install the original edition with the same ID at the same time.
 
-### Descrição e imagens do autor original
+### Original author's description and screenshots
 
-> As imagens e instruções originais documentam o upstream; não são garantia de que o layout M ou a validação física sejam idênticos.
+> Original screenshots and instructions describe the upstream project; they do not establish identical M layouts or physical validation.
 
 - **Virtual Dyno** — Do a full-throttle pull in one gear and get a power and torque curve, calculated from acceleration, car weight, air drag and rolling resistance. *Calculation*: as before 1.7 (the default: the acceleration sensor alone), or the 1.7 model, being tried on cars: the car's spinning parts (wheels and engine side, by the gear's ratio, so pulls in 2nd and 3rd agree), the road's slope (from the cruise just before the pull), and the acceleration sensor's shape anchored to the wheel speed over the whole pull (taking off the body's squat and the sensor's lag; the speed arrives only 10 times a second, too coarse for its own slope). Optionally corrected to standard air (SAE J1349 or DIN 70020, the pressure read from the engine computer while the Dyno screen shows); the engine computer's own torque gives the drivetrain loss it implies, to check yours against. `apps/dyno/physics.js` has the model; `kit/tools/test_dyno.js` checks it against a made-up car whose power is known, its signals timed as the car sends them. Settings for weight, body shape, drivetrain loss, hp/PS/kW and Nm/lb-ft/kgm. The rpm axis on Auto ends at 6000 for a diesel and 8000 for a petrol (*Engine* setting, as in Redline). Runs are saved; pin one as a baseline to see ± on every new pull (since 1.7 the first and last moments of a pull are left out in every mode, so a curve starts a little higher and ends a little lower than one saved before). Optional overlay of the engine computer's own torque reading.
 
 ![Original dyno screenshot](https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/24afb6465027f4b4cb342251ae7ae306c8643086/docs/screens/dyno.png)
 
-[Documentação e instruções originais completas](docs/upstream/README.md) · [Licença original](docs/upstream/LICENSE.original)
+[Full original documentation and instructions](docs/upstream/README.md) · [Original license](docs/upstream/LICENSE.original)
 
 <!-- M-UPSTREAM-DOCS:END -->
 
