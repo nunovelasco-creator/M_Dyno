@@ -45,10 +45,64 @@ jobs:
           (cd .upstream && node kit/tools/test_dyno.js && python kit/tools/build.py --store-no-sdk dyno)
           python scripts/package.py .upstream
           cp /tmp/dyno-original.png release/dyno-original.png
-          sha256sum release/*.tgz release/*.png > release/SHA256SUMS
+          (cd release && sha256sum *.tgz *.png > SHA256SUMS)
       - uses: actions/upload-artifact@v4
         with:
           name: dyno-focus-candidate
           path: release/
           if-no-files-found: error
           retention-days: 7
+  integrate-icon:
+    needs: qualify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/candidate/launcher-icon-focus'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: dyno-focus-candidate
+          path: candidate
+      - name: Integrate exactly the qualified icon and version
+        run: |
+          set -euo pipefail
+          git fetch origin candidate/launcher-icon-focus
+          test "$(git rev-parse origin/candidate/launcher-icon-focus)" = "$GITHUB_SHA"
+          cd candidate
+          sha256sum -c SHA256SUMS
+          cd ..
+          python3 - <<'PY'
+          import hashlib,json,subprocess,tarfile
+          from pathlib import Path
+          app=Path('apps/dyno/app.json')
+          state=Path('upstream-sync-state.json')
+          check=Path('scripts/check_branding.py')
+          d=json.loads(app.read_text()); s=json.loads(state.read_text())
+          assert d['version']==s['version']=='1.7.1'
+          icon=Path('apps/dyno/icon.png')
+          assert icon.read_bytes()==Path('candidate/dyno-original.png').read_bytes()
+          new=Path('candidate/dyno.png').read_bytes()
+          c=json.loads(Path('candidate/catalog.json').read_text())['components'][0]
+          assert c['version']=='1.7.2'
+          assert hashlib.sha256(new).hexdigest()==c['iconSha256']
+          with tarfile.open('candidate/dyno@1.7.2.tgz') as t:
+              assert t.extractfile('package/rhmiData/variantGroups/Common/images/dyno_icon.png').read()==new
+          old=subprocess.check_output(['git','hash-object',str(icon)],text=True).strip()
+          icon.write_bytes(new)
+          fresh=subprocess.check_output(['git','hash-object',str(icon)],text=True).strip()
+          assert old in check.read_text()
+          check.write_text(check.read_text().replace(old,fresh))
+          d['version']=s['version']='1.7.2'
+          app.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          state.write_text(json.dumps(s,indent=2)+'\n')
+          PY
+          python3 scripts/check_branding.py
+          git diff --exit-code -- 'apps/dyno/*.js'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/dyno/icon.png apps/dyno/app.json upstream-sync-state.json scripts/check_branding.py
+          git commit -m "Integrate qualified M_Dyno 1.7.2 launcher icon"
+          git push origin HEAD:refs/heads/candidate/launcher-icon-focus
