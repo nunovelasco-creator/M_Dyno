@@ -1,0 +1,54 @@
+name: M_Dyno launcher focus candidate
+on:
+  push:
+    branches: ['candidate/launcher-icon-focus']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify original branding and stage focus margin
+        run: |
+          set -euo pipefail
+          python -m pip install Pillow==11.3.0
+          python scripts/check_branding.py
+          cp apps/dyno/icon.png /tmp/dyno-original.png
+          python scripts/stage_focus_icon.py /tmp/dyno-original.png apps/dyno/icon.png
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('apps/dyno/app.json')
+          d=json.loads(p.read_text())
+          assert d['version']=='1.7.1'
+          d['version']='1.7.2'
+          p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - name: Test and build with exact upstream kit
+        run: |
+          set -euo pipefail
+          git clone --quiet --filter=blob:none https://github.com/cauliflowermossgrape/idrive7-apps.git .upstream
+          git -C .upstream checkout --detach "$(python -c 'import json; print(json.load(open("upstream-sync-state.json"))["commit"])')"
+          for f in apps/dyno/*.js; do node --check "$f"; done
+          git diff --exit-code -- 'apps/dyno/*.js'
+          python scripts/prepare_build.py .upstream
+          (cd .upstream && node kit/tools/test_dyno.js && python kit/tools/build.py --store-no-sdk dyno)
+          python scripts/package.py .upstream
+          cp /tmp/dyno-original.png release/dyno-original.png
+          sha256sum release/*.tgz release/*.png > release/SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dyno-focus-candidate
+          path: release/
+          if-no-files-found: error
+          retention-days: 7
