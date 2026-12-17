@@ -15,7 +15,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [a90e9130](https://github.com/nunovelasco-creator/M_Dyno/commit/a90e913077b8b971cb79184c09aa8fcac80a7691) — 2026-12-17
+- **Latest change on main:** [ba8e6983](https://github.com/nunovelasco-creator/M_Dyno/commit/ba8e6983f11b68d52bb2505bc6de0478dbbde033) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Dyno/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Dyno/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Dyno/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -27,11 +27,15 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent releases
 
-No versioned releases have been published in this repository yet.
+- [v1.7.1](https://github.com/nunovelasco-creator/M_Dyno/releases/tag/v1.7.1) — 2026-12-17
+- [Installation catalog](https://github.com/nunovelasco-creator/M_Dyno/releases/tag/catalog)
 - [See versions actually available in M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status)
 
 ### Recent changes
 
+- [ba8e6983](https://github.com/nunovelasco-creator/M_Dyno/commit/ba8e6983f11b68d52bb2505bc6de0478dbbde033) · 2026-12-17 — docs: use English-only README content and templates
+- [3206bd89](https://github.com/nunovelasco-creator/M_Dyno/commit/3206bd89c2425bd5f3f713604856256ac00ca672) · 2026-12-17 — docs: use English-only README content and templates
+- [0028402f](https://github.com/nunovelasco-creator/M_Dyno/commit/0028402ff8a4d4f8db8f9e4a87ae04d7c35d1057) · 2026-12-17 — docs: use English-only README content and templates
 - [a90e9130](https://github.com/nunovelasco-creator/M_Dyno/commit/a90e913077b8b971cb79184c09aa8fcac80a7691) · 2026-12-17 — Fix candidate manifest write indentation in qualification workflow
 - [df94991e](https://github.com/nunovelasco-creator/M_Dyno/commit/df94991ed53f44c9d05f3bdb6b30ae5ed96708cd) · 2026-12-17 — docs: mirror original application documentation
 - [50eb72b1](https://github.com/nunovelasco-creator/M_Dyno/commit/50eb72b1ffafb2a838f66f754e86720bd6d38fe4) · 2026-12-17 — Apply approved M&#95;Dyno icon and gated upstream qualification and release workflows
