@@ -5,7 +5,7 @@
 
 > Secção gerada automaticamente a partir do código, releases e catálogo. Não implica validação física no MGU. As secções descritivas abaixo mantêm o histórico do projeto.
 
-- **Última alteração na main:** [df94991e](https://github.com/nunovelasco-creator/M_Dyno/commit/df94991ed53f44c9d05f3bdb6b30ae5ed96708cd) — 2026-12-17
+- **Última alteração na main:** [a90e9130](https://github.com/nunovelasco-creator/M_Dyno/commit/a90e913077b8b971cb79184c09aa8fcac80a7691) — 2026-12-17
 - **Código e histórico:** [Commits](https://github.com/nunovelasco-creator/M_Dyno/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Dyno/releases) · [Testes / Actions](https://github.com/nunovelasco-creator/M_Dyno/actions)
 - **Base upstream registada:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -22,6 +22,7 @@ Ainda não há releases versionadas publicadas neste repositório.
 
 ### Histórico recente / Recent changes
 
+- [a90e9130](https://github.com/nunovelasco-creator/M_Dyno/commit/a90e913077b8b971cb79184c09aa8fcac80a7691) · 2026-12-17 — Fix candidate manifest write indentation in qualification workflow
 - [df94991e](https://github.com/nunovelasco-creator/M_Dyno/commit/df94991ed53f44c9d05f3bdb6b30ae5ed96708cd) · 2026-12-17 — docs: mirror original application documentation
 - [50eb72b1](https://github.com/nunovelasco-creator/M_Dyno/commit/50eb72b1ffafb2a838f66f754e86720bd6d38fe4) · 2026-12-17 — Apply approved M&#95;Dyno icon and gated upstream qualification and release workflows
 - [be0a294d](https://github.com/nunovelasco-creator/M_Dyno/commit/be0a294d9150b5ce36f598572c696eaccf68f6ee) · 2026-12-17 — Import pinned Virtual Dyno 1.7.0 and preserve original app identity
