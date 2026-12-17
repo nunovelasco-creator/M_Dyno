@@ -1,5 +1,34 @@
 # M_Dyno
 
+<!-- M-DOCS:BEGIN -->
+## Estado atual / Current status
+
+> Secção gerada automaticamente a partir do código, releases e catálogo. Não implica validação física no MGU. As secções descritivas abaixo mantêm o histórico do projeto.
+
+- **Última alteração na main:** [df94991e](https://github.com/nunovelasco-creator/M_Dyno/commit/df94991ed53f44c9d05f3bdb6b30ae5ed96708cd) — 2026-12-17
+- **Código e histórico:** [Commits](https://github.com/nunovelasco-creator/M_Dyno/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Dyno/releases) · [Testes / Actions](https://github.com/nunovelasco-creator/M_Dyno/actions)
+- **Base upstream registada:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+
+### Versões no código / Source versions
+
+| Componente | Versão | Fonte |
+|---|---|---|
+| M&#95;Dyno | 1.7.1 | [Manifesto](https://github.com/nunovelasco-creator/M_Dyno/blob/main/apps/dyno/app.json) |
+
+### Publicações recentes / Recent releases
+
+Ainda não há releases versionadas publicadas neste repositório.
+- [Consultar versões efetivamente disponíveis na M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status)
+
+### Histórico recente / Recent changes
+
+- [df94991e](https://github.com/nunovelasco-creator/M_Dyno/commit/df94991ed53f44c9d05f3bdb6b30ae5ed96708cd) · 2026-12-17 — docs: mirror original application documentation
+- [50eb72b1](https://github.com/nunovelasco-creator/M_Dyno/commit/50eb72b1ffafb2a838f66f754e86720bd6d38fe4) · 2026-12-17 — Apply approved M&#95;Dyno icon and gated upstream qualification and release workflows
+- [be0a294d](https://github.com/nunovelasco-creator/M_Dyno/commit/be0a294d9150b5ce36f598572c696eaccf68f6ee) · 2026-12-17 — Import pinned Virtual Dyno 1.7.0 and preserve original app identity
+- [d0c9b6a1](https://github.com/nunovelasco-creator/M_Dyno/commit/d0c9b6a19156fc30ef413d4618af850624a0ccc2) · 2026-12-17 — Initial commit
+
+<!-- M-DOCS:END -->
+
 <!-- M-UPSTREAM-DOCS:BEGIN -->
 ## M_Dyno — adaptação do projeto original
 
