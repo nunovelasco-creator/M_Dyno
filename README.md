@@ -27,6 +27,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent releases
 
+- [v1.7.4](https://github.com/nunovelasco-creator/M_Dyno/releases/tag/v1.7.4) — 2026-12-17
 - [v1.7.3](https://github.com/nunovelasco-creator/M_Dyno/releases/tag/v1.7.3) — 2026-12-17
 - [v1.7.2](https://github.com/nunovelasco-creator/M_Dyno/releases/tag/v1.7.2) — 2026-12-17
 - [v1.7.1](https://github.com/nunovelasco-creator/M_Dyno/releases/tag/v1.7.1) — 2026-12-17
