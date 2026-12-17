@@ -105,7 +105,7 @@ jobs:
               assert local['title']=='M_Dyno'
               assert local['screens'][0]['title']=='M_Dyno'
               assert local['texts']['zh-CN']['title']=='M_Dyno'
-                  app.write_text(json.dumps(local,ensure_ascii=False,indent=2)+'\n')
+              app.write_text(json.dumps(local,ensure_ascii=False,indent=2)+'\n')
               subprocess.run(['git','add','apps/dyno'],check=True)
           else:
               existing=subprocess.run(['gh','release','view','v'+version,'--repo',os.environ['GITHUB_REPOSITORY']],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode
