@@ -15,7 +15,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [05969a29](https://github.com/nunovelasco-creator/M_Dyno/commit/05969a29b56cef8425d994dbc61c97273a84538b) — 2026-12-17
+- **Latest change on main:** [2c1e6e90](https://github.com/nunovelasco-creator/M_Dyno/commit/2c1e6e90a9a16309e6c65a4dcf0dd42a1cbc631e) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Dyno/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Dyno/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Dyno/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -23,24 +23,25 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 | Component | Version | Source |
 |---|---|---|
-| M&#95;Dyno | 1.7.2 | [Manifest](https://github.com/nunovelasco-creator/M_Dyno/blob/main/apps/dyno/app.json) |
+| M&#95;Dyno | 1.7.3 | [Manifest](https://github.com/nunovelasco-creator/M_Dyno/blob/main/apps/dyno/app.json) |
 
 ### Recent releases
 
+- [v1.7.2](https://github.com/nunovelasco-creator/M_Dyno/releases/tag/v1.7.2) — 2026-12-17
 - [v1.7.1](https://github.com/nunovelasco-creator/M_Dyno/releases/tag/v1.7.1) — 2026-12-17
 - [Installation catalog](https://github.com/nunovelasco-creator/M_Dyno/releases/tag/catalog)
 - [See versions actually available in M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status)
 
 ### Recent changes
 
+- [2c1e6e90](https://github.com/nunovelasco-creator/M_Dyno/commit/2c1e6e90a9a16309e6c65a4dcf0dd42a1cbc631e) · 2026-12-17 — Remove launcher backplate and glow from M&#95;Dyno 1.7.3
+- [f280ec1d](https://github.com/nunovelasco-creator/M_Dyno/commit/f280ec1da4aa191a4acadd0f9846eb474bad9f59) · 2026-12-17 — Qualify foreground-only launcher artwork without changing application logic
+- [5f581e4a](https://github.com/nunovelasco-creator/M_Dyno/commit/5f581e4a825ee8065f94fd284a2f204bf49fdbcf) · 2026-12-17 — docs: mirror original application documentation
 - [05969a29](https://github.com/nunovelasco-creator/M_Dyno/commit/05969a29b56cef8425d994dbc61c97273a84538b) · 2026-12-17 — Integrate qualified M&#95;Dyno 1.7.2 launcher icon
 - [05692993](https://github.com/nunovelasco-creator/M_Dyno/commit/0569299372f1431bab045739244f460cc90479fb) · 2026-12-17 — Integrate the exact tested M&#95;Dyno icon and manifest on candidate branch
 - [66913a6e](https://github.com/nunovelasco-creator/M_Dyno/commit/66913a6e7b8adc9c867bae3603bda9d883cc59f9) · 2026-12-17 — Qualify a transparent launcher focus margin for M&#95;Dyno without altering app logic
 - [ac2c2824](https://github.com/nunovelasco-creator/M_Dyno/commit/ac2c282432627a50c1fc78cc3abf97c7b52b826f) · 2026-12-17 — docs: mirror original application documentation
 - [2d266dc5](https://github.com/nunovelasco-creator/M_Dyno/commit/2d266dc53248fc5486d2f624efdfd55c9ec12b09) · 2026-12-17 — docs: keep generated English strings safe in Python templates
-- [ba8e6983](https://github.com/nunovelasco-creator/M_Dyno/commit/ba8e6983f11b68d52bb2505bc6de0478dbbde033) · 2026-12-17 — docs: use English-only README content and templates
-- [3206bd89](https://github.com/nunovelasco-creator/M_Dyno/commit/3206bd89c2425bd5f3f713604856256ac00ca672) · 2026-12-17 — docs: use English-only README content and templates
-- [0028402f](https://github.com/nunovelasco-creator/M_Dyno/commit/0028402ff8a4d4f8db8f9e4a87ae04d7c35d1057) · 2026-12-17 — docs: use English-only README content and templates
 
 <!-- M-DOCS:END -->
 
