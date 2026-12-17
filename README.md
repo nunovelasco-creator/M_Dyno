@@ -1,2 +1,5 @@
 # M_Dyno
-Power checker
+
+Independent adaptation of [Virtual Dyno](https://github.com/cauliflowermossgrape/idrive7-apps/tree/24afb6465027f4b4cb342251ae7ae306c8643086/apps/dyno) by cauliflowermossgrape and contributors (MIT). Original app ID `dyno`, base 1.7.0; local version 1.7.1. Original JavaScript and physics model preserved. Only name and icon are intended to differ. Requires idrive7-renderd >= 2.1.15; initial M_STORE distribution ID7 only. Estimated power and torque are not a physical dynamometer measurement. Acceleration tests only in a controlled environment. Installation through [M_STORE](https://github.com/nunovelasco-creator/M_STORE) after package qualification.
+
+[Original screenshot](https://github.com/cauliflowermossgrape/idrive7-apps/blob/24afb6465027f4b4cb342251ae7ae306c8643086/docs/screens/dyno.png) · [Upstream instructions](https://github.com/cauliflowermossgrape/idrive7-apps/blob/24afb6465027f4b4cb342251ae7ae306c8643086/README.md) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
