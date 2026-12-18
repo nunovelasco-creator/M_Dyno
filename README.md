@@ -26,7 +26,7 @@ The live catalog takes precedence over this dated snapshot.
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [b48b701f](https://github.com/nunovelasco-creator/M_Dyno/commit/b48b701fe9cb9d933e14b1d72909b6f3c0546137) — 2026-12-18
+- **Latest change on main:** [3e6eff47](https://github.com/nunovelasco-creator/M_Dyno/commit/3e6eff47be865e1adf0a482f848578f965a49615) — 2026-12-18
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Dyno/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Dyno/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Dyno/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -48,6 +48,7 @@ The live catalog takes precedence over this dated snapshot.
 
 ### Recent changes
 
+- [3e6eff47](https://github.com/nunovelasco-creator/M_Dyno/commit/3e6eff47be865e1adf0a482f848578f965a49615) · 2026-12-18 — docs: refresh project status and show approved app artwork
 - [b48b701f](https://github.com/nunovelasco-creator/M_Dyno/commit/b48b701fe9cb9d933e14b1d72909b6f3c0546137) · 2026-12-18 — docs: mirror original application documentation
 - [19de05ba](https://github.com/nunovelasco-creator/M_Dyno/commit/19de05badbaf23c60375959e45a23ed2e5daf803) · 2026-12-17 — docs: mirror original application documentation
 - [f4e68a0b](https://github.com/nunovelasco-creator/M_Dyno/commit/f4e68a0bbd4eb679c9b2d491bc9502ec85042bf2) · 2026-12-17 — Qualify approved HD icon as new immutable 1.7.5 package
@@ -55,7 +56,6 @@ The live catalog takes precedence over this dated snapshot.
 - [42f600a3](https://github.com/nunovelasco-creator/M_Dyno/commit/42f600a3bfa48f6d0108c5df0e2d7c04ab2e608f) · 2026-12-17 — Apply approved premium launcher icon &#40;1.7.4&#41;
 - [2c1e6e90](https://github.com/nunovelasco-creator/M_Dyno/commit/2c1e6e90a9a16309e6c65a4dcf0dd42a1cbc631e) · 2026-12-17 — Remove launcher backplate and glow from M&#95;Dyno 1.7.3
 - [f280ec1d](https://github.com/nunovelasco-creator/M_Dyno/commit/f280ec1da4aa191a4acadd0f9846eb474bad9f59) · 2026-12-17 — Qualify foreground-only launcher artwork without changing application logic
-- [5f581e4a](https://github.com/nunovelasco-creator/M_Dyno/commit/5f581e4a825ee8065f94fd284a2f204bf49fdbcf) · 2026-12-17 — docs: mirror original application documentation
 
 <!-- M-DOCS:END -->
 
