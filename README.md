@@ -1,13 +1,24 @@
 # M_Dyno
 
+<!-- M-PROJECT-UPDATE:BEGIN -->
+<img src="apps/dyno/icon.png" alt="M_Dyno launcher icon" width="144" />
+
+## Latest project update — 2026-12-18
+
+The approved foreground-only HD icon removes the old backplate and glow. Source package 1.7.5 was qualified; central 1.7.6 uses the native-size icon. Original virtual dyno logic remains intact; power and torque are estimates.
+
+[Approved HD icon master](https://github.com/nunovelasco-creator/M_STORE/blob/main/branding/hd-352/M_Dyno.png) · [Source history](https://github.com/nunovelasco-creator/M_Dyno/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Dyno/releases)
+<!-- M-PROJECT-UPDATE:END -->
+
+
 <!-- M-DISTRIBUTION:BEGIN -->
 ## M_STORE distribution
 
-**Status checked on 2026-12-17:** Independent repository prepared; no installable component is present in the central catalog yet. Publication requires package qualification and verification. Power and torque curves are estimates.
+**Status checked on 2026-12-18:** **M_Dyno 1.7.6** is present in the central catalog (installation ID `dyno`). Available — physical validation pending. The central package version may differ from the source release; catalog inclusion does not itself establish physical validation.
 
 [Current catalog](https://github.com/nunovelasco-creator/M_STORE/blob/main/catalog.json) · [Sync status](https://github.com/nunovelasco-creator/M_STORE/blob/main/status.json) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
 
-The live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.
+The live catalog takes precedence over this dated snapshot.
 <!-- M-DISTRIBUTION:END -->
 
 <!-- M-DOCS:BEGIN -->
